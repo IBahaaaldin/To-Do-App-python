@@ -65,7 +65,7 @@ todo-list-python/
 │
 ├── assets/                             # Visuals used in documentation
 │   ├── python_project_banner.jpg       # Project header image in README.md
-│   └── gui_preview.jpg                 # Screenshot of the GUI
+│   └── GUI_preview.jpg                 # Screenshot of the GUI
 │
 ├── tasks.json                          # Persistent JSON task file
 ├── LICENSE                             # MIT license
@@ -79,14 +79,16 @@ todo-list-python/
 ### Run CLI version:
 
 ```bash
-python3 cli_version/todo_cli.py
+python3 src/todo_cli.py
 ```
 
 ### Run GUI version:
 
 ```bash
-python3 gui_version/todo_gui.py
+python3 src/todo_gui.py
 ```
+
+Run these from the project folder, so both versions share the same `tasks.json`. You need Python 3 with Tkinter, which some Linux systems package separately as `python3-tk`.
 
 ---
 
